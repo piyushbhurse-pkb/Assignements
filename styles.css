@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden; /* Prevents scrolling */
+}
+
+/* --- Navbar (10vh) --- */
+.navbar {
+    height: 10vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8vw;
+    background-color: #fff;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5vw;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+}
+
+.user-info {
+    background-color: #e3f2fd;
+    color: #2196f3;
+    padding: 0.8rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* --- Hero Section (90vh) --- */
+.hero-container {
+    height: 90vh; /* Remaining viewport height */
+    width: 100vw;
+    display: flex;
+    padding: 0 8vw;
+    align-items: center;
+}
+
+/* Left Content Div */
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.content-wrapper {
+    max-width: 500px;
+}
+
+.hero-left h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    color: #444;
+    margin-bottom: 1.5rem;
+}
+
+.blue-text {
+    color: #29b6f6;
+}
+
+.hero-left p {
+    font-size: 1.1rem;
+    color: #999;
+    margin-bottom: 2rem;
+}
+
+.cta-btn {
+    background-color: #29b6f6;
+    color: white;
+    border: none;
+    padding: 1.2rem 2.5rem;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(41, 182, 246, 0.2);
+}
+
+/* Right Image Div */
+.hero-right {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-right img {
+    max-height: 70vh; /* Scaled to fit within viewport */
+    max-width: 100%;
+    object-fit: contain;
+}
